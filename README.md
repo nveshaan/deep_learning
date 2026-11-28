@@ -38,13 +38,14 @@ This repo contains a checklist of deep learning components implemented from firs
 ## Model Paradigms
 
 **Discriminative** 
-
-*Implemented in architectures*
+- [ ] Masked Modeling
 
 **Generative**
-- [ ] GPT: Generative Pre-trained Transformer
-- [ ] VAE: Variational Autoencoder
-- [ ] GAN: Generative Adversarial Network
+- [ ] Autoregressive Modeling
+- [ ] Variational Autoencoder
+- [ ] Generative Adversarial Network
+- [ ] Normalizing Flows
+- [ ] Energy-Based Models
 - [ ] Diffusion
 - [ ] Flow Matching
 

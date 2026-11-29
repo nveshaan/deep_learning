@@ -10,7 +10,7 @@ This repo contains a checklist of deep learning components implemented from firs
 **Core**
 - [x] Neural Network
 - [ ] Weights Initialization
-- [ ] Activations
+- [ ] Activations <!-- + Kolmogorov-Arnold Networks -->
 - [ ] Normalization
 - [ ] Loss Functions
 - [ ] Optimizers
@@ -18,41 +18,64 @@ This repo contains a checklist of deep learning components implemented from firs
 - [ ] Regularization
 
 **Inductive Bias**
+
+*Spatial & Sequential*
 - [ ] CNN: Convolutional Neural Network
 - [ ] RNN: Recurrent Neural Network
 - [ ] GRU: Gated Recurrent Unit
 - [ ] LSTM: Long Short-Term Memory
-- [ ] SSM: State Space Model
-- [ ] GNN: Graph Neural Network
+- [ ] SSM: State Space Model <!-- Continuous-Time & Recurrent/Convolutional Duality -->
+
+*Relational & Set Invariants*
+- [ ] GNN: Graph Neural Network <!-- Graph Permutation Equivariance -->
+- [ ] Set Processing: Permutation-Invariant Networks <!-- Deep Sets, Set Transformer -->
+
+*Geometric & Physical Symmetry*
+- [ ] Geometric ML: $SE(3) / SO(3)$ Equivariant Networks <!-- EGNN, Vector Neurons, Spherical CNNs -->
+- [ ] Non-Euclidean: Hyperbolic Neural Networks & Poincaré Manifold Embeddings
+
+*Continuous & Functional*
+- [ ] Continuous-Time Models <!-- Neural ODEs, Liquid Neural Networks -->
+- [ ] Implicit Representations <!-- SIREN, NeRF primitives -->
+- [ ] Physics-Informed Neural Networks <!-- Hamiltonian Neural Networks -->
+- [ ] Deep Equilibrium Models <!-- DEQ, Implicit Function Theorem -->
+
+*Bio-Inspired & Emergent*
+- [ ] SNN: Spiking Neural Network <!-- Surrogate gradients, links to STE -->
+- [ ] NCA: Neural Cellular Automata <!-- Local rules, global structure -->
 
 **Attention**
+<!-- Associative Memory: Hopfield networks, modern Hopfield = attention -->
+<!-- Memory-Augmented Networks: Neural Turing Machine, DNC -->
 - [ ] Attention Mechanisms
-- [ ] Positional Encodings
+- [ ] Tokenization & Positional Encodings
 - [ ] Transformer
 
 **Modulation**
-- [ ] Conditional/Adaptive Normalization
+- [ ] Conditional & Adaptive Normalization
 - [ ] Hypernetworks
 - [ ] Gating Mechanisms
 
 ## Model Paradigms
 
 **Discriminative** 
-- [ ] Masked Modeling
+- [ ] Masked Language Modeling <!-- BERT -->
+- [ ] Masked Image Modeling <!-- MAE -->
 
 **Generative**
-- [ ] Autoregressive Modeling
-- [ ] Variational Autoencoder
-- [ ] Generative Adversarial Network
-- [ ] Normalizing Flows
-- [ ] Energy-Based Models
-- [ ] Diffusion
-- [ ] Flow Matching
+- [ ] Autoregressive Modeling <!-- PixelCNN, GPT -->
+- [ ] Variational Autoencoder <!-- also see VQ-VAE under Hacks -->
+- [ ] Generative Adversarial Network <!-- GAN, WGAN -->
+- [ ] Normalizing Flows <!-- RealNVP, Glow -->
+- [ ] Energy-Based Models <!-- Hopfield, RBM, DBN -->
+- [ ] Diffusion <!-- DDPM, DDIM, score-based SDEs, masked/discrete -->
+- [ ] Flow Matching <!-- Conditional Flow Matching, Rectified Flow -->
 
 **Joint Embedding**
-- [ ] Deep Metric Learning
-- [ ] Self-Distillation
-- [ ] Canonical Correlation Analysis
+- [ ] Deep Metric Learning <!-- SimCLR, MoCo, CLIP, SigLIP -->
+- [ ] Self-Distillation <!-- BYOL, DINO -->
+- [ ] Canonical Correlation Analysis <!-- Barlow Twins, VICReg -->
+- [ ] JEPA: Joint-Embedding Predictive Architecture
 
 ## Training
 
@@ -60,10 +83,11 @@ This repo contains a checklist of deep learning components implemented from firs
 - [ ] Knowledge Distillation
 - [ ] Domain Adaptation
 - [ ] Transfer Learning
+<!-- Uncertainty Estimation: Bayesian neural networks, MC dropout, deep ensembles -->
 
 **Hacks**
 - [ ] Reparameterization Trick
-- [ ] Gumbel-Softmax & Vector Quantisation
+- [ ] Gumbel-Softmax & Vector Quantization <!-- VQ-VAE, VQGAN, codebook & commitment loss -->
 - [ ] Log-Derivative Trick
 - [ ] Straight-Through Estimator (STE)
 - [ ] Gradient Reversal Layer (GRL)
@@ -73,6 +97,6 @@ This repo contains a checklist of deep learning components implemented from firs
 <!--
 core - math of nn, equivariance, andrej karpathy, colah
 inductive - goodfellow, geometry, mit, rnn blog
-attention - andrej's stanford video and blog
-generative - andrej's mingpt, mit, flowmatching, cs 182, deep unsupervised learning, murphy
-joint - ssl -->
+attention - andrej's stanford video and blog, hopfield networks is all you need (ramsauer et al.)
+generative - andrej's mingpt, mit, flowmatching, cs 182, deep unsupervised learning, murphy, song et al. (score-based sde)
+joint - ssl, a cookbook of self-supervised learning (balestriero et al.) -->

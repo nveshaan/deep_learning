@@ -19,30 +19,31 @@ This repo contains a checklist of deep learning components implemented from firs
 
 **Inductive Bias**
 
-*Spatial & Sequential*
+*Grids & Sequences (Translation & Temporal Causality)*
 - [ ] CNN: Convolutional Neural Network
 - [ ] RNN: Recurrent Neural Network
 - [ ] GRU: Gated Recurrent Unit
 - [ ] LSTM: Long Short-Term Memory
 - [ ] SSM: State Space Model <!-- Continuous-Time & Recurrent/Convolutional Duality -->
 
-*Relational & Set Invariants*
-- [ ] GNN: Graph Neural Network <!-- Graph Permutation Equivariance -->
+*Sets, Graphs & Higher Topologies (Permutation & Combinatorial Invariance)*
 - [ ] Set Processing: Permutation-Invariant Networks <!-- Deep Sets, Set Transformer -->
+- [ ] GNN: Graph Neural Network <!-- Graph Permutation Equivariance -->
+- [ ] TNN: Topological Neural Network <!-- Simplicial/Cell Complexes, Hodge Laplacian -->
 
-*Geometric & Physical Symmetry*
+*Geometric Symmetries & Manifold Curvature (Lie Groups & Non-Euclidean Spaces)*
 - [ ] Geometric ML: $SE(3) / SO(3)$ Equivariant Networks <!-- EGNN, Vector Neurons, Spherical CNNs -->
 - [ ] Non-Euclidean: Hyperbolic Neural Networks & Poincaré Manifold Embeddings
 
-*Continuous & Functional*
+*Continuous, Implicit & Functional Dynamics (Operator Learning & Fixed-Point Solvers)*
 - [ ] Continuous-Time Models <!-- Neural ODEs, Liquid Neural Networks -->
 - [ ] Implicit Representations <!-- SIREN, NeRF primitives -->
-- [ ] Physics-Informed Neural Networks <!-- Hamiltonian Neural Networks -->
+- [ ] Physics-Informed Neural Networks <!-- Hamiltonian/Langrangian Neural Networks -->
 - [ ] Deep Equilibrium Models <!-- DEQ, Implicit Function Theorem -->
 
-*Bio-Inspired & Emergent*
-- [ ] SNN: Spiking Neural Network <!-- Surrogate gradients, links to STE -->
-- [ ] NCA: Neural Cellular Automata <!-- Local rules, global structure -->
+<!-- *Bio-Inspired & Emergent*
+- [ ] SNN: Spiking Neural Network: Surrogate gradients, links to STE
+- [ ] NCA: Neural Cellular Automata: Local rules, global structure -->
 
 **Attention**
 <!-- Associative Memory: Hopfield networks, modern Hopfield = attention -->
@@ -68,7 +69,7 @@ This repo contains a checklist of deep learning components implemented from firs
 - [ ] Generative Adversarial Network <!-- GAN, WGAN -->
 - [ ] Normalizing Flows <!-- RealNVP, Glow -->
 - [ ] Energy-Based Models <!-- Hopfield, RBM, DBN -->
-- [ ] Diffusion <!-- DDPM, DDIM, score-based SDEs, masked/discrete -->
+- [ ] Diffusion <!-- DDPM, DDIM, LDM, score-based SDEs, masked/discrete -->
 - [ ] Flow Matching <!-- Conditional Flow Matching, Rectified Flow -->
 
 **Joint Embedding**

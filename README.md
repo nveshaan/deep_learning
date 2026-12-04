@@ -38,7 +38,8 @@ This repo contains a checklist of deep learning components implemented from firs
 *Continuous, Implicit & Functional Dynamics (Operator Learning & Fixed-Point Solvers)*
 - [ ] Continuous-Time Models <!-- Neural ODEs, Liquid Neural Networks -->
 - [ ] Implicit Representations <!-- SIREN, NeRF primitives -->
-- [ ] Physics-Informed Neural Networks <!-- Hamiltonian/Langrangian Neural Networks -->
+- [ ] Physics-Informed Neural Networks <!-- Hamiltonian/Lagrangian Neural Networks -->
+- [ ] Neural Operators <!-- FNO, DeepONet -->
 - [ ] Deep Equilibrium Models <!-- DEQ, Implicit Function Theorem -->
 
 <!-- *Bio-Inspired & Emergent*
@@ -81,9 +82,9 @@ This repo contains a checklist of deep learning components implemented from firs
 ## Training
 
 **Strategies**
-- [ ] Knowledge Distillation
-- [ ] Domain Adaptation
-- [ ] Transfer Learning
+- [ ] Knowledge Distillation <!-- Soft targets, DistilBERT, self-distillation -->
+- [ ] Domain Adaptation <!-- DANN, MMD, CORAL -->
+- [ ] Transfer Learning <!-- Fine-tuning, linear probing, LoRA, adapters -->
 <!-- Uncertainty Estimation: Bayesian neural networks, MC dropout, deep ensembles -->
 
 **Hacks**
